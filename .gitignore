@@ -1,0 +1,30 @@
+# Ignore build / output files
+*.hex
+*.lst
+*.map
+*.o
+*.obj
+*.cof
+*.elf
+*.sdb
+*.mdb
+*.log
+
+# IDE specific folders (uncomment or add more as needed)
+# MikroC / MPLAB / etc project output
+__history/
+__recovery/
+Debug/
+dist/
+build/
+out/
+
+# OS specific files
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# Editor / tooling
+.vscode/
+.idea/
+
